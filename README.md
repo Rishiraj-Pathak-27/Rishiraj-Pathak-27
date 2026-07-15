@@ -23,7 +23,7 @@
 
 ## 👨‍💻 About Me
 
-Hi 👋 I'm **Rishiraj U. Pathak**, a Computer Engineering student passionate about building impactful, scalable software — from open-source CLI tooling to AI-powered systems. I learn best by building and contributing to real-world projects.
+Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineering student passionate about building impactful, scalable software, AI-powered systems. I learn best by building and contributing to real-world projects.
 
 <br/>
 
