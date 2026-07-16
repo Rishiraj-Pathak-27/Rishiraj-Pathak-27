@@ -144,8 +144,8 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 
 | Category | Skills |
 |----------|---------|
-| **💻 Languages** | <img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,mysql" height="40"/> |
-| **⚛️ Frontend** | <img src="https://skillicons.dev/icons?i=react" height="40"/> |
+| **💻 Languages** | <img src="https://skillicons.dev/icons?i=java,python,javascriptmysql" height="40"/> |
+| **⚛️ Frontend** | <img src="https://skillicons.dev/icons?i=html,css" height="40"/> |
 | **🤖 AI / ML** | <img src="https://skillicons.dev/icons?i=tensorflow,keras" height="40"/> <img src="https://cdn.simpleicons.org/ollama/FFFFFF" height="35" title="Ollama"/> <img src="https://cdn.simpleicons.org/langchain" height="35"/> <img src="https://cdn.simpleicons.org/huggingface" height="35"/> |
 | **🧠 AI Concepts** | `Artificial Intelligence` `Machine Learning` `Deep Learning` `RAG` |
 | **📊 Data & Analytics** | <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="35"/> <img src="https://cdn.simpleicons.org/databricks" height="35"/> |
