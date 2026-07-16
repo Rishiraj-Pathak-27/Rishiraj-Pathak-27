@@ -140,35 +140,17 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 
 ---
 
-## 🛠️ Skills & Technologies
+## 🛠 Skills & Technologies
 
-### 🔤 Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java" height="40" title="Java"/>
-  <img src="https://skillicons.dev/icons?i=python" height="40" title="Python"/>
-  <img src="https://skillicons.dev/icons?i=javascript" height="40" title="JavaScript"/>
-  <img src="https://skillicons.dev/icons?i=html" height="40" title="HTML"/>
-  <img src="https://skillicons.dev/icons?i=css" height="40" title="CSS"/>
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" title="SQL / MySQL"/>
-</p>
-
-`Java` `Python` `JavaScript` `HTML` `CSS` `SQL`
-
+| Category | Skills |
+|----------|---------|
+| **💻 Languages** | <img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,mysql" height="40"/> |
+| **⚛️ Frontend** | <img src="https://skillicons.dev/icons?i=react" height="40"/> |
+| **🤖 AI / ML** | <img src="https://skillicons.dev/icons?i=tensorflow,keras" height="40"/> <img src="https://cdn.simpleicons.org/ollama" height="35"/> <img src="https://cdn.simpleicons.org/langchain" height="35"/> <img src="https://cdn.simpleicons.org/huggingface" height="35"/> |
+| **🧠 AI Concepts** | `Artificial Intelligence` `Machine Learning` `Deep Learning` `RAG` |
+| **📊 Data & Analytics** | <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="35"/> <img src="https://cdn.simpleicons.org/databricks" height="35"/> |
+| **🛠 Development Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode" height="40"/> |
 <br/>
-
-### 🧰 Frameworks & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react" height="40" title="React"/>
-  <img src="https://skillicons.dev/icons?i=tensorflow" height="40" title="TensorFlow"/>
-  <img src="https://skillicons.dev/icons?i=git" height="40" title="Git"/>
-  <img src="https://skillicons.dev/icons?i=github" height="40" title="GitHub"/>
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" title="VS Code"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="40" title="Power BI"/>
-</p>
-
-`React` `TensorFlow` `Git` `GitHub` `VS Code` `Power BI`
 
 <br/>
 
