@@ -114,7 +114,7 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 </tr>
 
 <tr style="background-color:#0a3d62;">
-<td style="border:3px solid #e94560; color:#ffffff; padding:10px;"><b>HalluRAG</b></td>
+<td style="border:3px solid #e94560; color:#ffffff; padding:10px;"><b>AI Hallucination Troubleshooter</b></td>
 <td style="border:3px solid #e94560; color:#ffffff; padding:10px;">LLM hallucination detection & correction using Retrieval-Augmented Generation and vector search</td>
 <td style="border:3px solid #e94560; color:#ffffff; padding:10px;"><code><b>Python</b></code> <code><b>RAG</b></code> <code><b>NLP</b></code> <code><b>Deep Learning</b></code></td>
 <td align="center" style="border:3px solid #e94560; color:#ffffff; padding:10px;"><a href="https://github.com/Rishiraj-Pathak-27/LLM-Hallucination-Detection-Correction-Using-RAG">🔗 Repo</a></td>
