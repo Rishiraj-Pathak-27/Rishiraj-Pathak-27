@@ -165,9 +165,10 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
   <img src="https://skillicons.dev/icons?i=git" height="40" title="Git"/>
   <img src="https://skillicons.dev/icons?i=github" height="40" title="GitHub"/>
   <img src="https://skillicons.dev/icons?i=vscode" height="40" title="VS Code"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="40" title="Power BI"/>
 </p>
 
-`React` `TensorFlow` `Git` `GitHub` `VS Code`
+`React` `TensorFlow` `Git` `GitHub` `VS Code` `Power BI`
 
 <br/>
 
