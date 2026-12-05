@@ -223,34 +223,66 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 
 <br/>
 
+
 ---
 
 ## 📈 GitHub Contribution Analytics
 
-<!-- GitHub contribution calendar -->
+### 🔥 Contribution Calendar
+
 <p align="center">
   <img
     src="https://ghchart.rshah.org/5BCDEC/Rishiraj-Pathak-27"
-    alt="Rishiraj Pathak's GitHub contribution calendar"
+    alt="GitHub Contribution Calendar"
     width="100%"
   />
 </p>
 
-<!-- Detailed contribution activity graph -->
+<p align="center">
+  <a href="https://github.com/Rishiraj-Pathak-27">
+    <img src="https://img.shields.io/badge/View%20All%20Contributions-GitHub-181717?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+### 📊 Contribution Activity Graph
+
+<p align="center">
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=Rishiraj-Pathak-27&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20GitHub%20Activity"
+      width="100%"
+      alt="GitHub Activity Graph"
+    />
+  </a>
+</p>
+
+### 🚀 GitHub Commit & Development Statistics
+
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Rishiraj-Pathak-27&bg_color=0d1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&area=true&area_color=16213e&hide_border=true&custom_title=Contribution%20Activity"
-    alt="GitHub contribution activity graph"
+    src="https://github-readme-stats.vercel.app/api?username=Rishiraj-Pathak-27&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github&show=reviews,prs_merged,prs_merged_percentage"
     width="100%"
+    alt="GitHub Commit and Development Statistics"
   />
 </p>
 
-<!-- Contribution streak analytics -->
+### ⚡ Contribution Streak
+
 <p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=Rishiraj-Pathak-27&theme=tokyonight&hide_border=true&background=0D1117&ring=5BCDEC&fire=e94560&currStreakLabel=5BCDEC"
-    alt="GitHub contribution streak statistics"
-    width="80%"
+    width="85%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+### 🏆 GitHub Achievements
+
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=Rishiraj-Pathak-27&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4"
+    width="100%"
+    alt="GitHub Profile Trophies"
   />
 </p>
 
@@ -258,16 +290,6 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rishiraj-Pathak-27&theme=tokyonight" width="49%" style="min-width:280px;"/>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Rishiraj-Pathak-27&layout=compact&theme=tokyonight&hide_border=true" width="49%" style="min-width:280px;"/>
-</p>
-
-<br/>
-
----
 
 ## 🤝 Let's Connect
 
