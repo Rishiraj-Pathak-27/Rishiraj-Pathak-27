@@ -1,3 +1,4 @@
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1a1a2e,40:16213e,80:0f3460,100:e94560&height=230&section=header&text=Rishiraj%20U.%20Pathak&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Computer%20Engineering%20Student%20%7C%20Open%20Source%20Contributor%20%7C%20Aspiring%20Software%20Engineer&descAlignY=60&descSize=17"/>
 <br/>
 
@@ -135,7 +136,6 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 </tr>
 </table>
 
-
 <br/>
 
 ---
@@ -150,7 +150,6 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 | **🧠 AI Concepts** | `Artificial Intelligence` `Machine Learning` `Deep Learning` `RAG` |
 | **📊 Data & Analytics** | <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="35"/> <img src="https://cdn.simpleicons.org/databricks" height="35"/> |
 | **🛠 Development Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode" height="40"/> |
-<br/>
 
 <br/>
 
@@ -159,11 +158,9 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 <p align="left">
   <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-1a1a2e?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Object%20Oriented%20Programming-16213e?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/AI fundamentals%20Machine%20Learning%20&%20Deep%20Learning-16213e?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI%20Fundamentals%20%26%20Machine%20Learning-16213e?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/RAG%20%2F%20VDB-0a3d62?style=for-the-badge"/>
-  
-  <img src="https://img.shields.io/badge/DBM%20Systems-e94560?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DBMS%20Systems-e94560?style=for-the-badge&logoColor=white"/>
 </p>
 
 <br/>
@@ -228,11 +225,36 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 
 ---
 
-# 📈 Contribution Graph
+## 📈 GitHub Contribution Analytics
 
+<!-- GitHub contribution calendar -->
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rishiraj-Pathak-27&bg_color=0d1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&area=true&hide_border=true"/>
+  <img
+    src="https://ghchart.rshah.org/5BCDEC/Rishiraj-Pathak-27"
+    alt="Rishiraj Pathak's GitHub contribution calendar"
+    width="100%"
+  />
 </p>
+
+<!-- Detailed contribution activity graph -->
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Rishiraj-Pathak-27&bg_color=0d1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&area=true&area_color=16213e&hide_border=true&custom_title=Contribution%20Activity"
+    alt="GitHub contribution activity graph"
+    width="100%"
+  />
+</p>
+
+<!-- Contribution streak analytics -->
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Rishiraj-Pathak-27&theme=tokyonight&hide_border=true&background=0D1117&ring=5BCDEC&fire=e94560&currStreakLabel=5BCDEC"
+    alt="GitHub contribution streak statistics"
+    width="80%"
+  />
+</p>
+
+<br/>
 
 ---
 
@@ -240,7 +262,7 @@ Hi 👋 I'm **Rishiraj U. Pathak**, an Electronics & Computer Science Engineerin
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rishiraj-Pathak-27&theme=tokyonight" width="49%" style="min-width:280px;"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rishiraj-Pathak-27&theme=tokyonight&hide_border=true" width="49%" style="min-width:280px;"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Rishiraj-Pathak-27&layout=compact&theme=tokyonight&hide_border=true" width="49%" style="min-width:280px;"/>
 </p>
 
 <br/>
