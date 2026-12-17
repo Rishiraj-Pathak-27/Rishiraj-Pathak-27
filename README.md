@@ -1,10 +1,8 @@
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Rishiraj-Pathak-27/Rishiraj-Pathak-27/HEAD/assets/sponsors/singularity-hero.svg" alt="Rishiraj U. Pathak. Cinematic title card: a black hole whose accretion disk is drawn from 851 contributions, one particle per day." width="100%">
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Rishiraj-Pathak-27/Rishiraj-Pathak-27/HEAD/assets/sponsors/singularity-hero.svg" alt="Rishiraj U. Pathak. Cinematic title card: a black hole whose accretion disk is drawn from 851 contributions, one particle per day." width="100%"></p>
 
 <p align="center">
-  <b>Rishiraj U. Pathak</b> · 🎓 Google Student Ambassador’26 (Cohort’26 Sem II) | Ex-intern: Netfotech Solutions | 1 × Hackathon Winner 🏆 | 3 × Project Competition Winner 🎖️ | RCOEM’27
+  <b>Rishiraj U. Pathak</b> · Aspiring Data Analyst &amp; AI/ML Engineer
 </p>
 
 <p align="center">
