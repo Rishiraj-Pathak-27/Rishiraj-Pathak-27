@@ -45,9 +45,11 @@
 
 ---
 
-> **Mission brief.** I'm an aspiring Data Analyst and AI/ML Engineer interested in transforming data into meaningful insights and building intelligent software solutions. My work revolves around Data Analytics, Machine Learning, Generative AI, RAG systems, and software development.
->
-> **Current objective.** Exploring advanced AI systems, intelligent automation, data engineering, and practical applications of machine learning while continuously strengthening my engineering skills.
+**Mission brief.** 
+>I'm an aspiring Data Analyst and AI/ML Engineer interested in transforming data into meaningful insights and building intelligent software solutions. My work revolves around Data Analytics, Machine Learning, Generative AI, RAG systems, and software development.
+
+ **Current objective.**
+>Exploring advanced AI systems, Optimizing SQL queries & data performance, intelligent automation, data engineering, and practical applications of machine learning & deep learning while continuously strengthening my engineering skills.
 
 ---
 
