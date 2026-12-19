@@ -241,18 +241,26 @@ A collection of practical data analytics projects focused on transforming raw da
 
 ---
 
+
 <!-- ========================================= -->
 <!--         OPEN SOURCE CONTRIBUTIONS         -->
 <!-- ========================================= -->
 
-### Open Source &amp; Community Contributions
+### 🌐 Open Source Contributions
 
-Exploring open-source ecosystems, collaborating with developer communities, and continuously learning through practical software development.
+Actively contributing to open-source projects by improving existing codebases, collaborating with maintainers, and participating in community-driven development.
 
-- Developing and maintaining personal GitHub repositories.
-- Exploring open-source frameworks, tools, and technologies.
-- Improving development practices through collaborative learning.
-- Interested in contributing to projects involving AI, data, and software engineering.
+| Repository | Pull Request | Status |
+|:---|:---:|:---:|
+| **OpenMRS - Patient Management** | [#2367](https://github.com/openmrs/openmrs-esm-patient-management/pull/2367) | 🟢 **Merged** |
+| **KDM CLI** | [#40](https://github.com/KDM-cli/kdm-cli/pull/40) | 🟢 **Merged** |
+| **Public APIs** | [#5480](https://github.com/public-apis/public-apis/pull/5480) | 🟡 **In Progress** |
+
+<p align="center">
+  <b>2 Merged Pull Requests · 1 Contribution In Progress</b>
+</p>
+
+I look forward to contributing to more open-source projects, collaborating with developers, and making meaningful improvements to community-driven software.
 
 ---
 
@@ -342,7 +350,6 @@ Areas I'm actively exploring and developing my skills in:
 - Retrieval-Augmented Generation (RAG)
 - Agentic AI &amp; Workflow Automation
 - Big Data Engineering &amp; Distributed Computing
-- Full-Stack Development
 
 ---
 
