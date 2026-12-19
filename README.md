@@ -1,6 +1,6 @@
 
 <!-- ========================================= -->
-<!--              PROFILE HERO                 -->
+<!--                 PROFILE HERO              -->
 <!-- ========================================= -->
 
 <p align="center">
@@ -45,11 +45,13 @@
 
 ---
 
-**Mission brief.** 
->I'm an aspiring Data Analyst and AI/ML Engineer interested in transforming data into meaningful insights and building intelligent software solutions. My work revolves around Data Analytics, Machine Learning, Generative AI, RAG systems, and software development.
+**Mission brief.**
 
- **Current objective.**
->Exploring advanced AI systems, Optimizing SQL queries & data performance, intelligent automation, data engineering, and practical applications of machine learning & deep learning while continuously strengthening my engineering skills.
+> I'm an aspiring Data Analyst and AI/ML Engineer interested in transforming data into meaningful insights and building intelligent software solutions. My work revolves around Data Analytics, Machine Learning, Generative AI, RAG systems, and software development.
+
+**Current objective.**
+
+> Exploring advanced AI systems, optimizing SQL queries and data performance, intelligent automation, data engineering, and practical applications of machine learning and deep learning while continuously strengthening my engineering skills.
 
 ---
 
@@ -65,69 +67,171 @@
 
 ---
 
-### Missions you keep in flight
+<!-- ========================================= -->
+<!--              FEATURED PROJECTS            -->
+<!-- ========================================= -->
 
-- `MSN-01` **[LLM-Hallucination-Detection-Correction-Using-RAG](https://github.com/Rishiraj-Pathak-27/LLM-Hallucination-Detection-Correction-Using-RAG)** · Real-time AI-powered system that detects and corrects LLM hallucinations using RAG, live web search, and NLP-based verification with source-backed responses.
-  <br>
-  <sub>Python · Flask · Ollama · Pinecone · RAG · ★ 2</sub>
+<h2 align="center">✦ Featured Projects</h2>
 
-- `MSN-02` **[Graduate Admission Prediction](https://github.com/Rishiraj-Pathak-27/Gradutate-Admission-Prediction-DL)** · Deep learning-based system that analyzes academic performance and application factors to estimate graduate admission chances.
-  <br>
-  <sub>Python · Deep Learning</sub>
+<p align="center">
+  <i>Engineering ideas into intelligent, data-driven solutions.</i>
+</p>
 
-- `MSN-03` **[Data Analytics Projects](https://github.com/Rishiraj-Pathak-27/data-analytics-project)** · A collection of analytics projects covering data cleaning, exploration, visualization, and business insights using SQL and Power BI.
-  <br>
-  <sub>SQL · Power BI · Data Analytics · ★ 1</sub>
+### 🤖 LLM Hallucination Detection &amp; Correction
 
-- `MSN-04` **[Basic-to-Advance-SQL](https://github.com/Rishiraj-Pathak-27/Basic-to-Advance-SQL)** · A structured SQL learning repository containing practical queries, examples, and explanations from beginner to advanced concepts.
-  <br>
-  <sub>MySQL · SQL · PL/SQL · ★ 2</sub>
+An AI-powered hallucination detection and correction system that verifies LLM-generated responses against live web sources and uses Retrieval-Augmented Generation to provide evidence-backed answers.
 
-- `MSN-05` **Autonomous Supply Chain Intelligence (RIMS)** · Intelligent logistics decision engine featuring demand forecasting, stockout prevention, reorder recommendations, supplier evaluation, and RAG-powered assistance.
-  <br>
-  <sub>Databricks · Apache Spark · ML · Delta Lake · RAG</sub>
+**Key Features**
+- CrossEncoder-based hallucination classification.
+- Live web search and contextual retrieval.
+- RAG-powered response correction.
+- Source-backed responses and chat history.
 
-- `MSN-06` **Dark Signal AI** · AI-powered classification of dark matter candidates using synthetic cosmic datasets, built during an 18-hour hackathon.
-  <br>
-  <sub>Python · React · TypeScript · Claude API</sub>
+**Technology Stack**
 
-- `MSN-07` **AeroCurb** · Emission capture, control, and analytics solution developed as an innovation project.
-  <br>
-  <sub>AI · Hardware · Analytics</sub>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white">
+  <img src="https://img.shields.io/badge/Pinecone-008080?style=flat-square">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+</p>
+
+<p>
+  <a href="https://github.com/Rishiraj-Pathak-27/LLM-Hallucination-Detection-Correction-Using-RAG">
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore LLM Hallucination Detection project">
+  </a>
+</p>
 
 ---
+
+### 🎓 Graduate Admission Prediction
+
+A deep learning-based prediction system that estimates graduate admission chances using academic performance and application-related factors.
+
+**Key Features**
+- Academic data preprocessing and feature scaling.
+- Neural network-based admission prediction.
+- Model training and evaluation.
+- Predictions based on academic and application factors.
+
+**Technology Stack**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+</p>
+
+<p>
+  <a href="https://github.com/Rishiraj-Pathak-27/Gradutate-Admission-Prediction-DL">
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Graduate Admission Prediction project">
+  </a>
+</p>
+
+---
+
+### 📦 RIMS — Intelligent Supply Chain &amp; Inventory Management
+
+An intelligent logistics decision engine combining Databricks analytics, machine learning, data processing, and a RAG-powered AI assistant to support smarter supply chain decisions.
+
+**Key Features**
+- Databricks-based historical data analytics.
+- Delivery risk classification and anomaly detection.
+- Demand forecasting and stockout prevention.
+- Inventory and reorder decision support.
+- RIMS Copilot using Pinecone and local Ollama inference.
+
+**Technology Stack**
+
+<p>
+  <img src="https://img.shields.io/badge/Databricks-EF3E42?style=flat-square&logo=databricks&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white">
+  <img src="https://img.shields.io/badge/Delta%20Lake-003366?style=flat-square">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Pinecone-008080?style=flat-square">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white">
+</p>
+
+<p>
+  <a href="https://github.com/Rishiraj-Pathak-27/RIMS">
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore RIMS project">
+  </a>
+</p>
+
+---
+
+### 📊 Data Analytics &amp; Business Intelligence
+
+A collection of practical data analytics projects focused on transforming raw datasets into meaningful business insights through SQL, data preparation, exploratory analysis, and visualization.
+
+**Featured Work**
+- [Retail Sales Analysis](https://github.com/Rishiraj-Pathak-27/data-analytics-project/tree/master/Retail_Analysis)
+- [Ola Data Analysis](https://github.com/Rishiraj-Pathak-27/data-analytics-project/tree/master/Ola-Project)
+- [Pizza Sales Analysis](https://github.com/Rishiraj-Pathak-27/data-analytics-project/tree/master/pizza_sales)
+- [Library Management System](https://github.com/Rishiraj-Pathak-27/data-analytics-project/tree/master/library_management_system)
+
+**Technology Stack**
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square">
+  <img src="https://img.shields.io/badge/Data%20Analytics-2563EB?style=flat-square">
+</p>
+
+<p>
+  <a href="https://github.com/Rishiraj-Pathak-27/data-analytics-project">
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Data Analytics projects">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Rishiraj-Pathak-27?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20MY%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all GitHub projects">
+  </a>
+</p>
+
+---
+
+<!-- ========================================= -->
+<!--              TECHNICAL ARSENAL            -->
+<!-- ========================================= -->
 
 ### Technical Arsenal
 
 **Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,mysql">
 </p>
 
 **AI / Machine Learning / Data Science**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,opencv">
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white">
   <img src="https://img.shields.io/badge/Pinecone-008080?style=for-the-badge">
 </p>
 
-**Data Analytics & Engineering**
+**Data Analytics &amp; Engineering**
 
 <p>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
   <img src="https://img.shields.io/badge/Databricks-EF3E42?style=for-the-badge&logo=databricks&logoColor=white">
-  <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://skillicons.dev/icons?i=mysql">
 </p>
 
-**Development & Tools**
+**Development &amp; Tools** 
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,flask,git,github,docker,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode,linux">
 </p>
 
-**AI Infrastructure & Automation**
+**AI Infrastructure &amp; Automation**
 
 <p>
   <img src="https://img.shields.io/badge/RAG-412991?style=for-the-badge">
@@ -137,7 +241,11 @@
 
 ---
 
-### Open Source & Community Contributions
+<!-- ========================================= -->
+<!--         OPEN SOURCE CONTRIBUTIONS         -->
+<!-- ========================================= -->
+
+### Open Source &amp; Community Contributions
 
 Exploring open-source ecosystems, collaborating with developer communities, and continuously learning through practical software development.
 
@@ -148,23 +256,27 @@ Exploring open-source ecosystems, collaborating with developer communities, and 
 
 ---
 
-### Experience & Community
+<!-- ========================================= -->
+<!--         EXPERIENCE & COMMUNITY            -->
+<!-- ========================================= -->
 
-**Software Engineer Trainee — Netfotech Solutions**
-<br>
+### Experience &amp; Community
+
+**Software Engineer Trainee - Netfotech Solutions**
+
 <sub>May 2025 – July 2025</sub>
 
 - Worked with the IT project team on CPGRAMS-related development.
 - Gained practical exposure to software development and project workflows.
 
-**Salesforce Admin Intern — Sampurv Technologies**
-<br>
+**Salesforce Admin Intern - Sampurv Technologies**
+
 <sub>June 2023 – July 2023</sub>
 
 - Explored Salesforce administration and user management.
 - Worked with data security, workflow automation, reports, and dashboards.
 
-**Google Student Ambassador — Team Google AI**
+**Google Student Ambassador - Team Google AI**
 
 - Engaging with student communities through Google AI initiatives.
 - Exploring Gemini and other Google AI tools.
@@ -172,7 +284,11 @@ Exploring open-source ecosystems, collaborating with developer communities, and 
 
 ---
 
-### Achievements & Recognition
+<!-- ========================================= -->
+<!--              ACHIEVEMENTS                 -->
+<!-- ========================================= -->
+
+### Achievements &amp; Recognition
 
 - 🏆 **1st Place — Claude Solvathon 2025**, IIIT Nagpur (18-hour hackathon).
 - 🏆 **Winner — IDEATHON'26**, PCE, for AeroCurb.
@@ -181,7 +297,11 @@ Exploring open-source ecosystems, collaborating with developer communities, and 
 
 ---
 
-### Certifications & Credentials
+<!-- ========================================= -->
+<!--             CERTIFICATIONS               -->
+<!-- ========================================= -->
+
+### Certifications &amp; Credentials
 
 Continuously expanding technical knowledge through structured learning, certifications, and hands-on experimentation.
 
@@ -193,11 +313,15 @@ Continuously expanding technical knowledge through structured learning, certific
 
 ---
 
+<!-- ========================================= -->
+<!--                 EDUCATION                 -->
+<!-- ========================================= -->
+
 ### Education
 
-**B.Tech — Electronics & Computer Science**
+**B.Tech — Electronics &amp; Computer Science**
 
-Shri Ramdeobaba College of Engineering & Management, Nagpur.
+Shri Ramdeobaba College of Engineering &amp; Management, Nagpur.
 
 **Diploma — Computer Engineering**
 
@@ -205,18 +329,26 @@ G.H. Raisoni Institute, Nagpur.
 
 ---
 
+<!-- ========================================= -->
+<!--             CURRENT OBJECTIVES            -->
+<!-- ========================================= -->
+
 ### Current Coordinates
 
 Areas I'm actively exploring and developing my skills in:
 
-- Advanced Data Analytics & Business Intelligence
-- Machine Learning & Deep Learning
+- Advanced Data Analytics &amp; Business Intelligence
+- Machine Learning &amp; Deep Learning
 - Retrieval-Augmented Generation (RAG)
-- Agentic AI & Workflow Automation
-- Big Data Engineering & Distributed Computing
+- Agentic AI &amp; Workflow Automation
+- Big Data Engineering &amp; Distributed Computing
 - Full-Stack Development
 
 ---
+
+<!-- ========================================= -->
+<!--              GITHUB ACTIVITY              -->
+<!-- ========================================= -->
 
 ### GitHub Activity
 
@@ -224,10 +356,12 @@ Areas I'm actively exploring and developing my skills in:
   <img
     src="https://github-readme-stats.vercel.app/api?username=Rishiraj-Pathak-27&show_icons=true&theme=transparent&hide_border=true"
     height="165"
+    alt="GitHub statistics"
   >
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishiraj-Pathak-27&layout=compact&theme=transparent&hide_border=true"
     height="165"
+    alt="Most used programming languages"
   >
 </p>
 
@@ -235,10 +369,15 @@ Areas I'm actively exploring and developing my skills in:
   <img
     src="https://streak-stats.demolab.com?user=Rishiraj-Pathak-27&theme=transparent&hide_border=true"
     width="100%"
+    alt="GitHub contribution streak"
   >
 </p>
 
 ---
+
+<!-- ========================================= -->
+<!--                TRANSMISSION               -->
+<!-- ========================================= -->
 
 <p align="center">
   <b>No mission reaches the horizon alone. Every sponsor extends the flight.</b>
