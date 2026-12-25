@@ -313,11 +313,6 @@ I look forward to contributing to more open-source projects, collaborating with 
 
 Continuously expanding technical knowledge through structured learning, certifications, and hands-on experimentation.
 
-<!-- Add verified certification links below -->
-
-- Add certification name — Issuing Organization
-- Add certification name — Issuing Organization
-- Add certification name — Issuing Organization
 
 ---
 
